@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TesloShop.Api/TesloShop.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TesloShop.Api.Tests/TesloShop.Api.Tests.csproj" />
+  </Folder>
+</Solution>
